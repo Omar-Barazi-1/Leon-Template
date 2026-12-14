@@ -6,12 +6,12 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Leon Template One</title>
-    <!-- Main Template CSS File -->
-    <link rel="stylesheet" href="CSS/leon.css">
     <!-- Render All Elements Normally -->
     <link rel="stylesheet" href="CSS/normalize.css">
     <!-- Font Awesome Library -->
     <link rel="stylesheet" href="CSS/all.min.css">
+    <!-- Main Template CSS File -->
+    <link rel="stylesheet" href="CSS/leon.css">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -21,9 +21,9 @@
 
 <body>
     <!-- Start Header -->
-    <div class="header">
+    <header>
         <div class="container">
-            <img class="logo" src="images/logo.png">
+            <img class="logo" src="images/logo.png" alt="Leon Logo">
             <div class="links">
                 <span class="icon">
                     <span></span>
@@ -38,18 +38,18 @@
                 </ul>
             </div>
         </div>
-    </div>
+    </header>
     <!-- End Header  -->
     <!-- Start Landing section -->
-    <div class="landing">
+    <section class="landing">
         <div class="intro-text">
             <h1>Hello There</h1>
             <p>We are Leon - Super Creative & Minimail Agency Web Template</p>
         </div>
-    </div>
+    </section>
     <!-- End Landing section -->
     <!-- Start Features -->
-    <div class="features">
+    <section class="features">
         <div class="container">
             <div class="feat">
                 <i class="fas fa-magic fa-3x"></i>
@@ -67,18 +67,18 @@
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. sed do eiusmod tempor incididunt ut lab</p>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End Features -->
     <!-- Start Services -->
-    <div class="services" id="services">
+    <section class="services" id="services">
         <div class="container">
-            <h1 class="special-heading">services</h1>
+            <h2 class="special-heading">services</h2>
             <p>Don't be busy, be productve</p>
             <div class="services-content">
                 <div class="col">
                     <div class="srv">
                         <i class="fas fa-palette fa-2x"></i>
-                        <div>
+                        <div class="text">
                             <h3>Graphic Design</h3>
                             <p>Graphic design is the process of visual
                                 communication and problem-solving
@@ -88,7 +88,7 @@
                     </div>
                     <div class="srv">
                         <i class="fab fa-sketch fa-2x"></i>
-                        <div>
+                        <div class="text">
                             <h3>UI & UX</h3>
                             <p>Process of enhancing user satisfaction
                                 with a product by improving the
@@ -100,7 +100,7 @@
                 <div class="col">
                     <div class="srv">
                         <i class="fas fa-brush fa-2x"></i>
-                        <div>
+                        <div class="text">
                             <h3>Web Design</h3>
                             <p>Web design encompasses many different
                                 skills and disciplines in the production
@@ -109,7 +109,7 @@
                     </div>
                     <div class="srv">
                         <i class="fas fa-pencil-ruler fa-2x"></i>
-                        <div>
+                        <div class="text">
                             <h3>Web Development</h3>
                             <p>Web development is a broad term for
                                 the work involved in developing a web site
@@ -118,20 +118,22 @@
                     </div>
                 </div>
                 <div class="col">
-                    <div class="img"></div>
+                    <div class="img">
+                        <img src="images/services.jpg" alt="">
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End Services -->
     <!-- Start Portfolio -->
-    <div class="portfolio" id="portfolio">
+    <section class="portfolio" id="portfolio">
         <div class="container">
-            <h1 class="special-heading">portfolio</h1>
+            <h2 class="special-heading">portfolio</h2>
             <p>If you do it right, it will last forever.</p>
             <div class="projects">
                 <div class="project">
-                    <div class="img"></div>
+                    <img src="images/portfolio-1.jpg" alt="">
                     <div class="text">
                         <h3>Project Here</h3>
                         <p>My creative ability is very difficult to measure because it can
@@ -139,7 +141,7 @@
                     </div>
                 </div>
                 <div class="project">
-                    <div class="img"></div>
+                    <img src="images/portfolio-2.jpg" alt="">
                     <div class="text">
                         <h3>Project Here</h3>
                         <p>My creative ability is very difficult to measure because it can
@@ -147,7 +149,7 @@
                     </div>
                 </div>
                 <div class="project">
-                    <div class="img"></div>
+                    <img src="images/portfolio-3.jpg" alt="">
                     <div class="text">
                         <h3>Project Here</h3>
                         <p>My creative ability is very difficult to measure because it can
@@ -156,15 +158,19 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End Portfolio -->
     <!-- Start About -->
-    <div class="about" id="about">
+    <section class="about" id="about">
         <div class="container">
-            <h1 class="special-heading">about</h1>
+            <h2 class="special-heading">about</h2>
             <p>Less is more work</p>
             <div class="about-content">
-                <div class="img"></div>
+                <div>
+                    <div class="img">
+                        <img src="images/about.jpg" alt="">
+                    </div>
+                </div>
                 <div class="text">
                     <h3>Lorem ipsum dolor sit amet, consectetur adipiscing elit,
                         sed do eiusmod tempor incididunt ut labore et dolore
@@ -177,16 +183,16 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End About -->
     <!-- Start Contact -->
-    <div class="contact" id="contact">
+    <section class="contact" id="contact">
         <div class="container">
-            <h1 class="special-heading">Contact</h1>
+            <h2 class="special-heading">contact</h2>
             <p>We are born to create</p>
             <div class="text">
                 <p class="p1">Feel free to drop us a line at:</p>
-                <p class="p2">leonagency@mail.com</p>
+                <a href="mailto:leonagency@mail.com">leonagency@mail.com</a>
                 <div class="icons">
                     <p>Find us on social networks:</p>
                     <i class="fab fa-youtube"></i>
@@ -195,7 +201,7 @@
                 </div>
             </div>
         </div>
-    </div>
+    </section>
     <!-- End Contact -->
     <!-- Start Footer -->
     <footer>
