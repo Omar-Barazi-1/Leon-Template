@@ -18,6 +18,7 @@
 /* Start Global Rules */
 * {
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
