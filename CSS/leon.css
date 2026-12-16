@@ -385,7 +385,7 @@ header .links ul li a:hover {
 .about .about-content {
     margin-top: var(--margin-between-content-and-special-heading);
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: var(--main-gap);
 }
 
